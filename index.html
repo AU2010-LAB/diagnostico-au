@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnóstico de estudio · Rumbo a USAC 2027</title>
+<style>
+:root{--logo:url("data:image/png;base64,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");--ink:#14284b;--paper:#f6f7f9;--card:#fff;--line:#d9dee7;--mut:#5b6678;--gold:#e0a82e;--ok:#2e7d5b;--mid:#b7791f;--bad:#b83a3a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:680px;margin:0 auto;padding:20px 16px 60px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0}
+h1{font-size:2rem}h2{font-size:1.35rem;margin:32px 0 6px}h3{font-size:1.05rem}
+p{margin:6px 0}.mut{color:var(--mut);font-size:.92rem}
+.hero{border-left:6px solid var(--gold);padding:4px 0 4px 14px;margin:10px 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0}
+label.f{display:block;font-weight:600;margin:12px 0 4px}
+input[type=text],select{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
+.q{padding:12px 0;border-top:1px solid var(--line)}.q:first-of-type{border-top:0}
+.q p{font-weight:500}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.opts label{flex:1 1 130px;border:1.5px solid var(--line);border-radius:8px;padding:10px;text-align:center;cursor:pointer;font-size:.93rem;background:#fff}
+.opts.col label{flex:1 1 100%;text-align:left}
+.opts input{position:absolute;opacity:0}
+.opts label:has(input:checked){border-color:var(--ink);background:var(--ink);color:#fff}
+.opts label:has(input:focus-visible){outline:3px solid var(--gold)}
+.opts label.s{flex:1 1 60px}
+.leg{display:flex;justify-content:space-between;font-size:.8rem;color:var(--mut);margin-top:4px}
+.bar{position:sticky;top:0;background:var(--paper);padding:8px 0;z-index:5;font-size:.85rem;color:var(--mut)}
+.bar i{display:block;height:6px;background:var(--line);border-radius:3px;margin-top:4px;overflow:hidden}
+.bar b{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}
+.text{background:#eef1f6;border-radius:8px;padding:12px;margin:8px 0;font-family:Georgia,serif}
+button{font:inherit;cursor:pointer;border:0;border-radius:8px;padding:12px 18px;background:var(--ink);color:#fff;font-weight:600}
+button.alt{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible{outline:3px solid var(--gold)}
+.err{color:var(--bad);font-weight:600;min-height:1.4em}
+.res-row{margin:14px 0}.res-row .top{display:flex;justify-content:space-between;gap:8px;font-weight:600}
+.track{height:12px;background:var(--line);border-radius:6px;overflow:hidden;margin:5px 0}
+.track div{height:100%}
+.tag{font-size:.8rem;padding:2px 8px;border-radius:99px;color:#fff;white-space:nowrap}
+.ok{background:var(--ok)}.mid{background:var(--mid)}.bad{background:var(--bad)}
+.tip{background:#fff8e6;border-left:4px solid var(--gold);padding:8px 12px;border-radius:4px;margin:6px 0;font-size:.95rem}
+.logo{width:76px;height:76px;background:var(--logo) center/contain no-repeat;margin-bottom:10px}
+body::after{content:"";position:fixed;inset:0;background:var(--logo) center/min(72vw,440px) no-repeat;opacity:.08;pointer-events:none;z-index:20}
+.hide{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div id="intro">
+  <div class="logo" role="img" aria-label="Logotipo de Asesoría Universitaria"></div><div class="hero"><h1>¿Cómo estudias hoy?</h1><p class="mut">Diagnóstico de estudio · Rumbo a USAC 2027</p></div>
+  <p>Este diagnóstico tarda unos 15 minutos. Al terminar verás en qué áreas de tu forma de estudiar estás bien y en cuáles conviene reforzar.</p>
+  <p class="mut">No es una prueba de conocimientos ni un diagnóstico psicológico: mide hábitos y habilidades de estudio. Responde con sinceridad, no hay respuestas buenas ni malas. Hazlo en un lugar tranquilo y sin buscar ayuda en la parte B.</p>
+  <div class="card">
+    <label class="f" for="nom">Tu nombre</label><input type="text" id="nom" autocomplete="name">
+    <label class="f" for="car">Carrera a la que aspiras</label><input type="text" id="car">
+  </div>
+  <button id="go">Empezar</button><p class="err" id="e0"></p>
+</div>
+<div id="test" class="hide">
+  <div class="bar"><span id="pt">0 de 0 respondidas</span><i><b id="pb"></b></i></div>
+  <h2>Parte A · Tus hábitos de estudio</h2>
+  <p class="mut">Elige qué tan seguido te pasa cada frase cuando estudias. 1 = casi nunca · 4 = casi siempre.</p>
+  <div id="A"></div>
+  <h2>Parte B · Mini prueba de habilidades</h2>
+  <p class="mut">8 preguntas cortas. Una sola respuesta por pregunta. En las de memoria, el contenido se muestra solo 6 segundos y una sola vez.</p>
+  <div id="B"></div>
+  <h2>Parte C · Tu contexto</h2>
+  <div class="card" id="C"></div>
+  <button id="fin">Ver mis resultados</button><p class="err" id="e1"></p>
+</div>
+<div id="res" class="hide"></div>
+</div>
+<script>
+// ====== CONFIGURACIÓN: escribe aquí tu número de WhatsApp con código de país, sin + ni espacios (ej. 50255551234) ======
+var ADMIN_WHATSAPP="50250187037";
+// ===================================================================================================================
+var AREAS=[
+{k:"C",n:"Concentración",tip:"Estudia en bloques de 25 minutos con el celular en modo avión y fuera de tu vista; descansa 5 minutos entre bloques.",
+ q:["Mantengo la atención 25 minutos o más sin revisar el celular.","Puedo ignorar ruidos u otras distracciones mientras estudio.","Termino lo que empiezo a estudiar antes de pasar a otra cosa.","Me doy cuenta rápido cuando mi mente se fue a otro lado y regreso a la tarea."]},
+{k:"M",n:"Memoria",tip:"Al terminar de estudiar, cierra el material y escribe todo lo que recuerdes. Repasa el mismo tema a los 1, 3 y 7 días.",
+ q:["Recuerdo lo que estudié ayer sin tener que releerlo todo.","Puedo explicar con mis palabras lo que acabo de aprender.","Uso técnicas como preguntarme a mí mismo, resumir o repasar en intervalos.","Retengo instrucciones de varios pasos sin tener que anotarlas."]},
+{k:"O",n:"Organización de ideas",tip:"Convierte cada tema en un esquema o mapa de una hoja: idea principal y tres ideas de apoyo.",
+ q:["Organizo lo que estudio en esquemas, mapas o resúmenes.","Distingo con claridad las ideas principales de los detalles.","Mis apuntes están ordenados y encuentro rápido lo que necesito.","Antes de resolver un problema o escribir, planifico los pasos."]},
+{k:"T",n:"Comprensión de lectura",tip:"Lee con método: pregúntate de qué trata antes de leer, subraya solo ideas clave y resume el texto en 2 líneas.",
+ q:["Después de leer, puedo decir de qué trata el texto y cuál es su idea central.","Entiendo lo que el autor quiere decir aunque no lo diga de forma directa.","Si no entiendo un párrafo, uso estrategias (releer, subrayar, buscar palabras) en lugar de seguir de largo.","Puedo comparar dos textos o ideas y señalar diferencias."]},
+{k:"H",n:"Hábitos y manejo del tiempo",tip:"Cada noche anota 3 prioridades para el día siguiente y arma un horario semanal de estudio que sí puedas cumplir.",
+ q:["Tengo un horario de estudio semanal y lo cumplo.","Calculo cuánto tiempo necesito para cada tema antes de empezar.","Empiezo con anticipación en vez de dejar todo para último momento.","Priorizo lo más importante o difícil antes de lo más cómodo."]}];
+var B=[
+{g:"C",q:"Compara las dos líneas. ¿Cuántas diferencias hay entre ellas?",x:"Original: Reunión 14-03 · Aula 207 · Prof. Mérida · 18:45<br>Copia: Reunión 14-08 · Aula 207 · Prof. Mérida · 18:54",o:["1","2","3","4"],a:1},
+{g:"C",q:"¿Cuántas veces aparece el número 7 en esta serie?",x:"3 7 1 7 7 4 9 7 2 7 5 7",o:["4","5","6","7"],a:2},
+{g:"M",q:"Mira la secuencia (6 segundos). Luego responde: ¿cuánto suman el primer y el último número?",s:"4 – 9 – 2 – 7 – 5",o:["7","9","11","12"],a:1},
+{g:"M",q:"Mira la lista (6 segundos). ¿Cuál palabra NO estaba en la lista?",s:"mesa · río · lápiz · cuerda · sol · puerta",o:["río","cuerda","nube","sol"],a:2},
+{g:"T",q:"Lee el texto. ¿Cuál es su idea central?",x:"Durante el sueño, el cerebro repasa lo que viste durante el día y fortalece las conexiones importantes. Por eso, quien duerme poco la noche anterior a un examen suele recordar menos, aunque haya estudiado muchas horas. Esto no significa que estudiar sea inútil: significa que el descanso es parte del estudio. Una estrategia útil es repasar un tema por la tarde y volver a revisarlo brevemente al día siguiente.",o:["Estudiar muchas horas garantiza buenas notas","El descanso forma parte del estudio y ayuda a recordar","Los exámenes deben hacerse por la tarde","Repasar no es necesario si se duerme bien"],a:1},
+{g:"T",q:"Según el texto, ¿qué se puede concluir de alguien que estudia 8 horas pero duerme 3 antes del examen?",o:["Aprenderá más que quien duerme bien","Podría recordar menos de lo esperado","Estudiar no le sirvió de nada","Solo importa el tiempo de estudio"],a:1,keep:1},
+{g:"R",q:"¿Qué número sigue? 3, 6, 12, 24, …",o:["30","36","48","60"],a:2},
+{g:"R",q:"Luis termina un trabajo a las 15:30, dos horas después que Ana. Ana empezó a las 11:00. ¿Cuánto tardó Ana?",o:["2 horas","2 horas 30 min","3 horas","4 horas 30 min"],a:1}];
+var CX=[
+{id:"hs",q:"¿Cuántas horas a la semana estudias?",o:["Menos de 5","5 a 10","11 a 20","Más de 20"]},
+{id:"lg",q:"¿Dónde sueles estudiar?",o:["En mi casa, lugar tranquilo","En mi casa, con ruido o distracciones","Biblioteca u otro lugar","Varios lugares"]},
+{id:"dif",q:"¿Qué es lo que más te cuesta al estudiar?",o:["Empezar o mantenerme constante","Concentrarme","Recordar lo que estudio","Entender lo que leo","Organizar mi tiempo","Los nervios ante el examen"]},
+{id:"pre",m:1,q:"¿Qué materia te preocupa más? (puedes elegir más de una)",o:["Física","Química","Lenguaje","Biología","Matemática"]},
+{id:"tm",q:"¿Cuánto tiempo diario puedes dedicar a estudiar tus temarios?",o:["15 minutos","1 hora","2 horas","3 horas","Más de 3 horas"]}];
+var NIV=function(s){return s>=13?["Fortaleza","ok","var(--ok)"]:s>=8?["En desarrollo","mid","var(--mid)"]:["Por reforzar","bad","var(--bad)"]};
+var $=function(i){return document.getElementById(i)},total=20+8+5,tmr={};
+function ra(name,opts,cls){return '<div class="opts '+(cls||"")+'">'+opts.map(function(t,i){return '<label class="'+(cls?"":"")+'"><input type="radio" name="'+name+'" value="'+i+'">'+t+'</label>'}).join("")+'</div>'}
+function build(){
+ var h="",n=0;
+ AREAS.forEach(function(a,ai){h+='<div class="card"><h3>'+a.n+'</h3>';a.q.forEach(function(t,i){n++;
+  h+='<div class="q"><p>'+n+'. '+t+'</p><div class="opts">'+[1,2,3,4].map(function(v){return '<label class="s"><input type="radio" name="a'+ai+'_'+i+'" value="'+v+'">'+v+'</label>'}).join("")+'</div><div class="leg"><span>Casi nunca</span><span>Casi siempre</span></div></div>'});h+='</div>'});
+ $("A").innerHTML=h;h="";
+ B.forEach(function(b,i){h+='<div class="card q"><p>'+(i+1)+'. '+b.q+'</p>';
+  if(b.x)h+='<div class="text">'+b.x+'</div>';
+  if(b.s)h+='<div class="text" id="s'+i+'" aria-live="polite"><button type="button" class="alt" data-s="'+i+'">Mostrar (6 segundos)</button></div>';
+  h+=ra("b"+i,b.o,"col")+'</div>'});
+ $("B").innerHTML=h;
+ $("C").innerHTML=CX.map(function(c){if(c.m)return '<fieldset id="c_'+c.id+'" style="border:0;padding:0;margin:0"><legend class="f" style="font-weight:600;margin:12px 0 4px;padding:0">'+c.q+'</legend><div class="opts col">'+c.o.map(function(o,i){return '<label><input type="checkbox" name="c_'+c.id+'" value="'+i+'">'+o+'</label>'}).join("")+'</div></fieldset>';return '<label class="f" for="c_'+c.id+'">'+c.q+'</label><select id="c_'+c.id+'"><option value="">Elige una opción</option>'+c.o.map(function(o,i){return '<option value="'+i+'">'+o+'</option>'}).join("")+'</select>'}).join("");
+ document.querySelectorAll("[data-s]").forEach(function(btn){btn.onclick=function(){var i=btn.dataset.s,box=$("s"+i);box.innerHTML=B[i].s+'<p class="mut">Se ocultará en 6 segundos…</p>';
+  setTimeout(function(){box.innerHTML='<span class="mut">Ya no se muestra. Responde con lo que recuerdes.</span>'},6000)}});
+ document.addEventListener("change",prog);prog()}
+function prog(){var d=document.querySelectorAll("#A input:checked,#B input:checked").length;
+ document.querySelectorAll("#C select").forEach(function(s){if(s.value!=="")d++});if(document.querySelector("#C input:checked"))d++;
+ $("pt").textContent=d+" de "+total+" respondidas";$("pb").style.width=(d/total*100)+"%"}
+$("go").onclick=function(){if(!$("nom").value.trim()){$("e0").textContent="Escribe tu nombre para continuar.";return}
+ $("intro").classList.add("hide");$("test").classList.remove("hide");window.scrollTo(0,0);build()};
+$("fin").onclick=function(){
+ var miss=null;
+ AREAS.forEach(function(a,ai){a.q.forEach(function(_,i){if(!miss&&!document.querySelector('input[name="a'+ai+'_'+i+'"]:checked'))miss=document.querySelector('input[name="a'+ai+'_'+i+'"]')})});
+ B.forEach(function(_,i){if(!miss&&!document.querySelector('input[name="b'+i+'"]:checked'))miss=document.querySelector('input[name="b'+i+'"]')});
+ CX.forEach(function(c){var e=$("c_"+c.id);if(c.m){if(!miss&&!document.querySelector('input[name="c_'+c.id+'"]:checked'))miss=e}else if(!miss&&e.value==="")miss=e});
+ if(miss){$("e1").textContent="Falta responder al menos una pregunta. Te llevo a ella.";miss.closest(".q,.card,label,div").scrollIntoView({block:"center"});return}
+ show()};
+function show(){
+ var sc=AREAS.map(function(a,ai){var s=0;a.q.forEach(function(_,i){s+=+document.querySelector('input[name="a'+ai+'_'+i+'"]:checked').value});return{k:a.k,n:a.n,s:s,t:a.tip}});
+ var ok=B.map(function(b,i){return +document.querySelector('input[name="b'+i+'"]:checked').value===b.a?1:0});
+ var by=function(g){var r=0,t=0;B.forEach(function(b,i){if(b.g===g){t++;r+=ok[i]}});return[r,t]};
+ var tot=ok.reduce(function(a,b){return a+b},0),nom=$("nom").value.trim(),car=$("car").value.trim();
+ var fort=sc.filter(function(x){return x.s>=13}),dev=sc.filter(function(x){return x.s>=8&&x.s<=12}),pri=sc.filter(function(x){return x.s<=7}).sort(function(a,b){return a.s-b.s});
+ var list=function(a){return a.length?a.map(function(x){return x.n}).join(", "):"Ninguna por ahora"};
+ var h='<div class="logo" role="img" aria-label="Logotipo de Asesoría Universitaria"></div><div class="hero"><h1>Tus resultados, '+nom.split(" ")[0]+'</h1><p class="mut">Diagnóstico de estudio · Rumbo a USAC 2027</p></div>';
+ h+='<div class="card"><h3>Resumen</h3><p><b>Estás bien en:</b> '+list(fort)+'</p><p><b>En desarrollo (necesitan práctica):</b> '+list(dev)+'</p><p><b>Por reforzar primero:</b> '+list(pri)+'</p></div>';
+ h+='<h2>Tus hábitos por área</h2><p class="mut">Cada área suma de 4 a 16 puntos según lo que tú reportaste.</p>';
+ sc.forEach(function(x){var v=NIV(x.s);h+='<div class="res-row"><div class="top"><span>'+x.n+'</span><span class="tag '+v[1]+'">'+v[0]+' · '+x.s+'/16</span></div><div class="track"><div style="width:'+(x.s/16*100)+'%;background:'+v[2]+'"></div></div>'+(x.s<13?'<div class="tip"><b>Qué hacer:</b> '+x.t+'</div>':'')+'</div>'});
+ var rs=by("R"),mp={C:["C","Concentración"],M:["M","Memoria"],T:["T","Comprensión de lectura"]},gap="";
+ Object.keys(mp).forEach(function(g){var s=sc.filter(function(x){return x.k===g})[0].s,p=by(g);
+  if(s>=13&&p[0]<p[1])gap+='<div class="tip">En <b>'+mp[g][1]+'</b> dices que estás bien, pero en la prueba acertaste '+p[0]+' de '+p[1]+'. Practica con ejercicios reales para confirmar tu nivel.</div>';
+  if(s<=7&&p[0]===p[1])gap+='<div class="tip">En <b>'+mp[g][1]+'</b> te evaluaste bajo, pero acertaste '+p[0]+' de '+p[1]+' en la prueba. Probablemente rindes mejor de lo que crees.</div>'});
+ h+='<h2>Mini prueba de habilidades</h2><div class="card"><p><b>'+tot+' de 8 respuestas correctas</b></p><p>Atención: '+by("C")[0]+'/2 · Memoria de trabajo: '+by("M")[0]+'/2 · Comprensión: '+by("T")[0]+'/2 · Razonamiento: '+rs[0]+'/2</p></div>'+gap;
+ var A1=sc.map(function(x){return x.k+x.s}).join(" "),cx=CX.map(function(c){return CX.indexOf(c)===2?"":""}),
+ txt="Diagnóstico USAC 2027\nNombre: "+nom+"\nCarrera: "+car+"\n"+sc.map(function(x){return x.n+": "+x.s+"/16"}).join("\n")+"\nMini prueba: "+tot+"/8 (Atención "+by("C")[0]+"/2, Memoria "+by("M")[0]+"/2, Comprensión "+by("T")[0]+"/2, Razonamiento "+rs[0]+"/2)\nPrioridad: "+list(pri)+"\nHoras de estudio/semana: "+CX[0].o[$("c_hs").value]+"\nMe cuesta más: "+CX[2].o[$("c_dif").value]+"\nMaterias que me preocupan: "+Array.prototype.map.call(document.querySelectorAll('input[name="c_pre"]:checked'),function(e){return CX[3].o[e.value]}).join(", ")+"\nTiempo diario para estudiar: "+CX[4].o[$("c_tm").value]+"\nLugar: "+CX[1].o[$("c_lg").value]+"\nRespuestas parte A: "+AREAS.map(function(a,ai){return a.q.map(function(_,i){return document.querySelector('input[name="a'+ai+'_'+i+'"]:checked').value}).join("")}).join("-")+"\nRespuestas parte B: "+B.map(function(_,i){return "ABCD"[document.querySelector('input[name="b'+i+'"]:checked').value]}).join("");
+ h+='<h2>Comparte tus resultados</h2><p>Compártenos tus resultados para saber cómo estás en este momento de tu proceso. Úsalos como un panorama claro de dónde te encuentras antes de empezar a prepararte, y decide en qué áreas enfocarte al estudiar tus temarios.</p><div class="card"><a id="wa" target="_blank" rel="noopener" style="display:inline-block;background:var(--ink);color:#fff;font-weight:600;border-radius:8px;padding:12px 18px;text-decoration:none">Enviar por WhatsApp</a> <button class="alt" id="cp">Copiar resultados</button><p class="mut" id="cm"></p><p class="mut"><b>Si el botón no abre WhatsApp</b>, copia todo el texto de este cuadro, pégalo en un mensaje y envíalo por WhatsApp al número <b>5018 7037</b>:</p><textarea id="tx" readonly rows="8" style="width:100%;font:inherit;font-size:.85rem;padding:8px;border:1px solid var(--line);border-radius:8px"></textarea></div><p class="mut">Te acompañaremos en tu proceso de ingreso a la USAC. ¡Mucho éxito!</p>';
+ $("test").classList.add("hide");var r=$("res");r.innerHTML=h;r.classList.remove("hide");window.scrollTo(0,0);
+ $("tx").value=txt;$("wa").href="https://wa.me/"+ADMIN_WHATSAPP+"?text="+encodeURIComponent(txt);
+ $("cp").onclick=function(){var f=function(){$("cm").textContent="Resultados copiados. Pégalos y envíalos por WhatsApp al 5018 7037."};
+  var g=function(){$("tx").select();$("cm").textContent="Selecciona y copia el texto del cuadro."};if(navigator.clipboard)navigator.clipboard.writeText(txt).then(f,g);else g()}}
+</script>
+</body>
+</html>
